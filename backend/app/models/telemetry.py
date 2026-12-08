@@ -5,6 +5,7 @@ from sqlalchemy.orm import Mapped, mapped_column
 
 from app.core.database import Base
 
+
 class ApiEvent(Base):
     __tablename__ = "api_events"
 
